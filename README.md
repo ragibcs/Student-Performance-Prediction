@@ -211,12 +211,12 @@ python predict.py --interactive
 
 All evaluation figures are generated and stored in `reports/figures/`:
 
-| Visualization Title | Description | Preview / File Path |
-| :--- | :--- | :--- |
-| **Final Confusion Matrix** | 2x2 Heatmap showing 25 True Negatives, 47 True Positives, and minimal False Pass errors. | `reports/figures/10_confusion_matrix.png` |
-| **ROC AUC Curve** | Receiver Operating Characteristic Curve achieving **AUC = 0.9448**. | `reports/figures/11_final_roc_curve.png` |
-| **Tuned Model Comparison** | Grouped bar chart comparing Accuracy, Precision, Recall, F1, and AUC. | `reports/figures/08_tuned_model_comparison_bar.png` |
-| **Correlation Heatmap** | Feature correlations with target grade. | `reports/figures/04_correlation_heatmap.png` |
+| Visualization Title | Description | Image Preview |
+| :--- | :--- | :---: |
+| **Final Confusion Matrix** | 2x2 Heatmap showing 25 True Negatives, 47 True Positives, and minimal False Pass errors. | ![Final Confusion Matrix](reports/figures/10_confusion_matrix.png) |
+| **ROC AUC Curve** | Receiver Operating Characteristic Curve achieving **AUC = 0.9448**. | ![ROC AUC Curve](reports/figures/11_final_roc_curve.png) |
+| **Tuned Model Comparison** | Grouped bar chart comparing Accuracy, Precision, Recall, F1, and AUC. | ![Tuned Model Comparison](reports/figures/08_tuned_model_comparison_bar.png) |
+| **Correlation Heatmap** | Feature correlations with target grade. | ![Correlation Heatmap](reports/figures/04_correlation_heatmap.png) |
 
 ---
 
